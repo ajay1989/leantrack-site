@@ -61,6 +61,7 @@ body {
 img {
   display: block;
   max-width: 100%;
+  height: auto;
 }
 
 a {
@@ -471,6 +472,8 @@ a:hover {
   grid-column: 8 / span 4;
   justify-self: center;
   width: min(100%, 320px);
+  aspect-ratio: 552 / 1200;
+  object-fit: cover;
   border-radius: 44px;
   overflow: hidden;
   border: 1px solid var(--hairline);
