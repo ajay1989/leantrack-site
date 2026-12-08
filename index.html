@@ -3,125 +3,184 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LeanTrack™: Train. Track. Transform.</title>
-  <meta name="description" content="LeanTrack™ is your all-in-one fitness companion — workout planner, weight tracker, body composition analysis, fat loss planner, and cardio logging. 100% private, no account needed." />
+  <title>LeanTrack: Fat Loss Tracker for iPhone</title>
+  <meta name="description" content="Track daily weight, body fat and every workout set in one calm iPhone app. LeanTrack is free, needs no account, and keeps your data on your iPhone." />
+  <link rel="canonical" href="https://leantrack.in/" />
+  <meta name="theme-color" content="#0e1215" />
+  <meta name="apple-itunes-app" content="app-id=6761296342" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://leantrack.in/" />
+  <meta property="og:title" content="LeanTrack: Fat Loss Tracker for iPhone" />
+  <meta property="og:description" content="Daily weight, body fat and every workout set in one calm app. Free, no account, your data stays on your iPhone." />
+  <meta property="og:image" content="https://leantrack.in/img/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="629" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="icon.png" />
+  <link rel="apple-touch-icon" href="icon.png" />
+  <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "LeanTrack",
+    "alternateName": "LeanTrack: Fat Loss Tracker",
+    "operatingSystem": "iOS 26 or later",
+    "applicationCategory": "HealthApplication",
+    "description": "Track daily weight, body fat and every workout set. Free, no account, data stays on your iPhone.",
+    "url": "https://leantrack.in/",
+    "downloadUrl": "https://apps.apple.com/app/leantrack-fat-loss-tracker/id6761296342",
+    "image": "https://leantrack.in/img/og.jpg",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <nav>
-    <a href="index.html" class="nav-logo">
-      <img src="icon.png" class="nav-icon" alt="LeanTrack™" />
-      LeanTrack™
-    </a>
-    <ul class="nav-links">
-      <li><a href="support.html">Support</a></li>
-      <li><a href="privacy.html">Privacy</a></li>
-      <li><a href="terms.html">Terms</a></li>
-    </ul>
-  </nav>
+  <header class="site-nav">
+    <a href="./" class="wordmark" aria-label="LeanTrack home">LEANTRACK</a>
+    <nav aria-label="Site">
+      <ul>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <section class="hero">
-    <div class="badge"><span class="badge-dot"></span> Available on iOS</div>
-    <h1>Train. Track.<br /><span>Transform.</span></h1>
-    <p>Workout planner, weight tracking, body composition, fat loss milestones, and cardio logging — all in one app. Built clean, with no distractions.</p>
-    <div class="hero-cta">
-      <a href="https://apps.apple.com/app/leantrack-fat-loss-tracker/id6761296342" class="btn btn-primary" target="_blank" rel="noopener">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-        Download on App Store
-      </a>
-    </div>
-    <div class="trust-row">
-      <span class="trust-item">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-        100% Private
-      </span>
-      <span class="trust-item">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-        No Account Needed
-      </span>
-      <span class="trust-item">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-        No Paywalls
-      </span>
-    </div>
-  </section>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-photo">
+        <img src="img/welcomehero.jpg"
+             srcset="img/welcomehero-small.jpg 900w, img/welcomehero.jpg 1600w"
+             sizes="100vw" width="1600" height="2400"
+             alt="An athlete resting with his hands on his knees in a dark gym." fetchpriority="high" />
+      </div>
+      <svg class="descent-line" viewBox="0 0 300 100" aria-hidden="true" focusable="false">
+        <path pathLength="1" d="M0.0 12.7 L5.0 11.4 L10.0 14.5 L15.0 12.5 L20.0 14.6 L25.0 15.2 L30.0 13.1 L35.0 14.9 L40.0 12.6 L45.0 13.8 L50.0 11.8 L55.0 10.0 L60.0 11.1 L65.0 15.8 L70.0 14.2 L75.0 13.6 L80.0 16.5 L85.0 22.2 L90.0 24.7 L95.0 25.5 L100.0 31.5 L105.0 29.3 L110.0 34.3 L115.0 34.2 L120.0 32.8 L125.0 31.2 L130.0 31.3 L135.0 35.9 L140.0 34.8 L145.0 37.3 L150.0 40.4 L155.0 41.0 L160.0 43.2 L165.0 41.1 L170.0 39.0 L175.0 38.2 L180.0 41.6 L185.0 42.7 L190.0 42.9 L195.0 45.4 L200.0 46.8 L205.0 46.8 L210.0 51.2 L215.0 54.7 L220.0 54.2 L225.0 56.7 L230.0 58.7 L235.0 63.8 L240.0 67.6 L245.0 67.4 L250.0 73.5 L255.0 71.9 L260.0 73.0 L265.0 77.0 L270.0 75.7 L275.0 77.4 L280.0 75.1 L285.0 78.4 L290.0 82.5 L295.0 84.9 L300.0 90.0" />
+      </svg>
+      <div class="hero-copy">
+        <h1 id="hero-title" class="display">Train. Track. <strong>Transform.</strong></h1>
+        <p class="lede">A fat loss tracker for iPhone that keeps the numbers honest: your weight trend, your body fat, and every set you lift.</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://apps.apple.com/app/leantrack-fat-loss-tracker/id6761296342" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            Download on the App Store
+          </a>
+          <ul class="facts">
+            <li>Free</li>
+            <li>No account</li>
+            <li>No paywalls</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-  <div class="features-section">
-    <p class="section-label">Features</p>
-    <h2 class="section-title">Everything you need, nothing you don't</h2>
-    <p class="section-sub">Nine focused tools built for real fitness and fat loss progress.</p>
+    <section class="chapter" aria-labelledby="weigh-title">
+      <figure class="chapter-photo">
+        <img style="object-position: 50% 8%" src="img/weighthero-small.jpg" srcset="img/weighthero-small.jpg 900w, img/weighthero.jpg 1600w"
+             sizes="(max-width: 860px) 100vw, 58vw" width="900" height="1350" loading="lazy"
+             alt="Bare feet on a dark bathroom scale, lit by morning light from a window." />
+      </figure>
+      <div class="chapter-text">
+        <h2 id="weigh-title" class="display">One weigh&#8209;in a day.</h2>
+        <p class="lede">Log it yourself or let Apple Health bring it in. The trend smooths out water and salt, so you see the real direction.</p>
+        <ul class="spec">
+          <li><b>Trend</b> Weekly average and your pace of loss</li>
+          <li><b>Apple Health</b> Weight syncs in, and your own entry wins for that day</li>
+          <li><b>Units</b> Kilograms or pounds, switch any time</li>
+        </ul>
+      </div>
+    </section>
 
-    <div class="features">
-      <div class="feature-card">
-        <div class="feature-icon">🏋️</div>
-        <h3>Workout Planner</h3>
-        <p>Build a weekly training schedule with strength and cardio days. Add exercises, set targets, and track every session live — sets, reps, and weight included.</p>
+    <section class="chapter is-flipped" aria-labelledby="measure-title">
+      <figure class="chapter-photo">
+        <img style="object-position: 50% 22%" src="img/bodyhero-small.jpg" srcset="img/bodyhero-small.jpg 900w, img/bodyhero.jpg 1600w"
+             sizes="(max-width: 860px) 100vw, 58vw" width="900" height="1350" loading="lazy"
+             alt="A man measuring his waist with a tape measure." />
+      </figure>
+      <div class="chapter-text">
+        <h2 id="measure-title" class="display">Measure, don't guess.</h2>
+        <p class="lede">Neck, waist and hips with a tape. LeanTrack works out your body fat with the US Navy method and shows you how to measure each one.</p>
+        <ul class="spec">
+          <li><b>Body fat</b> US Navy formula, from three measurements</li>
+          <li><b>Lean mass</b> Tracked over time, next to fat mass</li>
+          <li><b>Waist to height</b> A quick check of where you stand</li>
+        </ul>
       </div>
-      <div class="feature-card">
-        <div class="feature-icon">📋</div>
-        <h3>Live Workout Logging</h3>
-        <p>Log sets in real time with smart pre-fill from your last session. Add or remove sets on the fly, and your progress is auto-saved as you go.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🏃</div>
-        <h3>Cardio Logging</h3>
-        <p>Log treadmill, cycling, rowing, elliptical, cross trainer, stepper, swimming, and more — with duration and distance tracking.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">⚖️</div>
-        <h3>Weight Tracking</h3>
-        <p>Log daily weight with progress charts, weekly trends, and smart analysis of your fat loss pace.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">📊</div>
-        <h3>Body Composition</h3>
-        <p>US Navy formula calculates body fat %, lean mass, and tracks how your composition changes over time.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🎯</div>
-        <h3>Fat Loss Planner</h3>
-        <p>Calorie targets, body fat milestones with target body weight at each level, and timeline estimates — from Normal to Athletic to Visible Abs.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🥗</div>
-        <h3>Nutrition Targets</h3>
-        <p>Personalized calorie and macro targets based on your body stats, with a protein food browser.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🧠</div>
-        <h3>Daily Insights</h3>
-        <p>Smart daily snapshot highlights what's going well and where you can improve. No AI subscription, no paywalls.</p>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🏆</div>
-        <h3>Streaks &amp; Achievements</h3>
-        <p>Stay motivated with daily streaks, fitness levels, and milestone badges that unlock as you progress.</p>
-      </div>
-    </div>
-  </div>
+    </section>
 
-  <div class="privacy-callout">
-    <div class="privacy-callout-inner">
-      <div class="privacy-icon">🔒</div>
-      <div class="privacy-callout-text">
-        <h2>Your data never leaves your phone</h2>
-        <p>LeanTrack™ stores everything locally on your device using Apple's SwiftData. No accounts, no cloud sync, no data collection. Your health data is yours alone.</p>
+    <section class="chapter" aria-labelledby="train-title">
+      <figure class="chapter-photo">
+        <img style="object-position: 50% 30%" src="img/workouthero-small.jpg" srcset="img/workouthero-small.jpg 900w, img/workouthero.jpg 1600w"
+             sizes="(max-width: 860px) 100vw, 58vw" width="900" height="1350" loading="lazy"
+             alt="An athlete setting up a barbell deadlift in a dark gym." />
+      </figure>
+      <div class="chapter-text">
+        <h2 id="train-title" class="display">Plan the week. Log every set.</h2>
+        <p class="lede">Build strength and cardio days, then log live with last session's weights already filled in.</p>
+        <ul class="spec">
+          <li><b>Live log</b> Sets, reps and weight, saved as you go</li>
+          <li><b>Cardio</b> Treadmill to swimming, saved to Apple Health</li>
+          <li><b>Exercises</b> Guides and images for every movement</li>
+        </ul>
       </div>
-    </div>
-  </div>
+    </section>
 
-  <footer>
-    <div class="footer-brand">
-      <img src="icon.png" alt="LeanTrack™" />
-      <span>© 2026 LeanTrack™. All rights reserved.</span>
-    </div>
-    <div class="footer-links">
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms of Use</a>
+    <section class="also" aria-labelledby="also-title">
+      <h2 id="also-title" class="display">And the rest of the plan.</h2>
+      <ul>
+        <li><b>Fat loss planner</b><span>Your calorie deficit, body fat milestones and a timeline to reach them.</span></li>
+        <li><b>Nutrition</b><span>Calorie and protein targets worked out from your own stats.</span></li>
+        <li><b>Daily insights</b><span>What is going well and what to fix today, worked out on your iPhone.</span></li>
+        <li><b>Streaks</b><span>Weigh-in and step streaks, levels and milestones.</span></li>
+      </ul>
+    </section>
+
+    <section class="promise" aria-labelledby="promise-title">
+      <div class="promise-inner">
+        <h2 id="promise-title" class="display">Your data stays on this iPhone.</h2>
+        <dl>
+          <div>
+            <dt>No account</dt>
+            <dd>Nothing to sign up for and nothing to log in to.</dd>
+          </div>
+          <div>
+            <dt>On your device</dt>
+            <dd>Weight, measurements and workouts are stored on your iPhone, not on a server.</dd>
+          </div>
+          <div>
+            <dt>Crash reports only</dt>
+            <dd>Anonymous crash reports help fix bugs. Your health data never leaves the phone.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="closing-copy">
+        <h2 id="closing-title" class="display">Start with today's weight.</h2>
+        <a class="btn" href="https://apps.apple.com/app/leantrack-fat-loss-tracker/id6761296342" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          Download on the App Store
+        </a>
+        <p class="facts">iPhone, iOS 26 or later</p>
+      </div>
+      <img class="closing-screen" src="img/screen-welcome.jpg" width="552" height="1200" loading="lazy"
+           alt="The LeanTrack welcome screen on iPhone, with the Get started button." />
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <p>© 2026 LeanTrack. All rights reserved.</p>
+      <nav aria-label="Footer">
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+      </nav>
     </div>
   </footer>
-
 </body>
 </html>
